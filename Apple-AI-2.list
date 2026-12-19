@@ -1,0 +1,27 @@
+# Apple Intelligence / Siri / Relay rules / CN Maps
+# Route these domains to a supported-region proxy group, such as a TW node
+# CN Maps (直連，必須放在 ls.apple.com 前面)
+DOMAIN-KEYWORD,cn-ssl.ls.apple.com,DIRECT
+# Apple Intelligence / Siri / Relay (走代理)
+DOMAIN,wps.apple.com,PROXY
+DOMAIN,guzzoni.apple.com,PROXY
+DOMAIN,mask-api.fe.apple-dns.net,PROXY
+DOMAIN,mask-api.icloud.com,PROXY
+DOMAIN,probe.icloud.com,PROXY
+DOMAIN,metrics.icloud.com,PROXY
+DOMAIN-SUFFIX,apple-relay.akamaized.net,PROXY
+DOMAIN-SUFFIX,apple-carry-relay.cloudflare.com,PROXY
+DOMAIN-SUFFIX,apple-dns.net,PROXY
+DOMAIN-SUFFIX,smoot.apple.com,PROXY
+DOMAIN-SUFFIX,apple-relay.apple.com,PROXY
+DOMAIN-SUFFIX,apple-relay.cloudflare.com,PROXY
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com,PROXY
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net,PROXY
+DOMAIN-SUFFIX,cp4.cloudflare.com,PROXY
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com,PROXY
+DOMAIN-SUFFIX,gateway.icloud.com,PROXY
+DOMAIN-SUFFIX,ls.apple.com,PROXY
+DOMAIN-SUFFIX,mask-h2.icloud.com,PROXY
+DOMAIN-SUFFIX,mask.icloud.com,PROXY
+DOMAIN-SUFFIX,apps.mzstatic.com,PROXY
+DOMAIN-KEYWORD,siri,PROXY
