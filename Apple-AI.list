@@ -16,7 +16,7 @@ HOST-SUFFIX,apple-relay.cloudflare.com
 HOST-SUFFIX,apple-relay.fastly-edge.com
 HOST-SUFFIX,apple-relay.mask.apple-dns.net
 HOST-SUFFIX,cp4.cloudflare.com
-HOST-SUFFIX,gspe1-ssl.ls.apple.com, TW
+HOST-SUFFIX,gspe1-ssl.ls.apple.com,TW
 HOST-SUFFIX,gateway.icloud.com
 HOST-SUFFIX,ls.apple.com
 HOST-SUFFIX,mask-h2.icloud.com
